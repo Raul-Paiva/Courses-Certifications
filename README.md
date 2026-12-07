@@ -27,7 +27,7 @@ A curated record of courses and professional certifications completed throughout
 | Course | Provider | Credential |
 |---|---|---|
 | C# Completo: Programacao Orientada a Objetos + Projetos | Udemy | [View certificate](https://www.udemy.com/certificate/UC-06017dbf-6889-46bf-9829-c8c21e6f77ea/) |
-| InfiniBand Essentials | NVIDIA Academy | Not publicly linked |
+| InfiniBand Essentials | NVIDIA Academy | [View certificate](certifications-without-links/infiniband-essentials.png) |
 
 ### 2026
 

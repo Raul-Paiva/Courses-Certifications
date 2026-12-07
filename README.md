@@ -9,7 +9,6 @@ A curated record of courses and professional certifications completed throughout
 
 - [2023](#2023)
 - [2024](#2024)
-- [2025](#2025)
 - [2026](#2026)
 - [2027](#2027)
 - [2028](#2028)
@@ -29,10 +28,6 @@ A curated record of courses and professional certifications completed throughout
 |---|---|---|
 | C# Completo: Programacao Orientada a Objetos + Projetos | Udemy | [View certificate](https://www.udemy.com/certificate/UC-06017dbf-6889-46bf-9829-c8c21e6f77ea/) |
 | InfiniBand Essentials | NVIDIA Academy | Not publicly linked |
-
-### 2025
-
-_No courses recorded yet._
 
 ### 2026
 
@@ -58,10 +53,4 @@ _No courses recorded yet._
 - [ ] Add an advanced professional certification
 - [ ] Explore a specialization aligned with career goals
 
-## Template for New Entries
 
-```markdown
-| Course name | Provider | [View certificate](certificate-url) |
-```
-
-Keep entries consistent and add courses in chronological order. Add a public verification link whenever it is available.
